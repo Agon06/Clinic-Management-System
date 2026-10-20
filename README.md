@@ -1,8 +1,8 @@
 # SMK
 
-SMK eshte nje projekt web ne PHP per menaxhimin e nje klinike, me module per paciente, termine, pagesa, receta, staf, analiza laboratorike dhe dosje mjekesore.
+SMK is a PHP-based web project for clinic management, featuring modules for patients, appointments, payments, prescriptions, staff, laboratory tests, and medical records.
 
-## Teknologjite
+## Technologies
 
 - PHP
 - MySQL
@@ -10,22 +10,22 @@ SMK eshte nje projekt web ne PHP per menaxhimin e nje klinike, me module per pac
 - CSS
 - XML
 
-## Struktura
+## Project Structure
 
-- `index.php` - hyrja ne sistem
-- `php/` - faqet dhe logjika e aplikacionit
-- `css/` - stilizimi
-- `js/` - nderveprimet ne frontend
-- `sql/klinika_db.sql` - struktura dhe te dhenat baze te databazes
-- `xml/patients.xml` - te dhena XML per paciente
+- `index.php` – Entry point of the system
+- `php/` – Application pages and logic
+- `css/` – Styling
+- `js/` – Frontend interactions
+- `sql/klinika_db.sql` – Database structure and initial data
+- `xml/patients.xml` – XML data for patients
 
-## Konfigurimi lokal
+## Local Setup
 
-1. Krijo nje databaze MySQL me emrin `klinika_db`.
-2. Importo `sql/klinika_db.sql`.
-3. Verifiko lidhjen ne `php/config.php`.
-4. Hape projektin ne nje server lokal si XAMPP.
+1. Create a MySQL database named `klinika_db`.
+2. Import `sql/klinika_db.sql`.
+3. Check the database connection settings in `php/config.php`.
+4. Run the project on a local server such as XAMPP.
 
-## Autori
+## Author
 
-Publikuar nga [Agon06](https://github.com/Agon06).
+Published by [Agon06](https://github.com/Agon06).
